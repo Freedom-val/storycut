@@ -1,0 +1,29 @@
+{
+  "name": "local-storycut-studio",
+  "private": false,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180",
+    "start": "vite --host 127.0.0.1 --port 5180 --open",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4180",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "lucide-react": "^0.577.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@playwright/test": "1.63.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.3"
+  },
+  "license": "MIT",
+  "author": "lihua",
+  "description": "Local interactive film-game editor (StoryCut / 本地编排器) — public tree synced from author desktop, unpublished stories removed"
+}

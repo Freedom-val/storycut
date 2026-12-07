@@ -1,0 +1,100 @@
+{
+  "note": "确定性对比只取核心事件（scene_enter/choice_triggered/choice_commit/variable_changed/jump/ending_reached）；媒体缓冲事件因宿主而异。",
+  "branch": "bra_open",
+  "finalVariables": {
+    "var_courage": 1,
+    "var_opened": true
+  },
+  "coreEvents": [
+    {
+      "type": "scene_enter",
+      "sceneId": "scn_door",
+      "sceneVisit": 1,
+      "timeMs": 0,
+      "objectId": null,
+      "payload": {
+        "sceneName": "门前"
+      }
+    },
+    {
+      "type": "choice_triggered",
+      "sceneId": "scn_door",
+      "sceneVisit": 1,
+      "timeMs": 5000,
+      "objectId": "cho_door",
+      "payload": {
+        "prompt": "要开门吗？"
+      }
+    },
+    {
+      "type": "choice_commit",
+      "sceneId": "scn_door",
+      "sceneVisit": 1,
+      "timeMs": 5000,
+      "objectId": "cho_door",
+      "payload": {
+        "branchId": "bra_open",
+        "branchText": "开门"
+      }
+    },
+    {
+      "type": "variable_changed",
+      "sceneId": "scn_door",
+      "sceneVisit": 1,
+      "timeMs": 5000,
+      "objectId": "var_courage",
+      "payload": {
+        "variableId": "var_courage",
+        "kind": "add",
+        "oldValue": 0,
+        "newValue": 1,
+        "actionIndex": 0
+      }
+    },
+    {
+      "type": "variable_changed",
+      "sceneId": "scn_door",
+      "sceneVisit": 1,
+      "timeMs": 5000,
+      "objectId": "var_opened",
+      "payload": {
+        "variableId": "var_opened",
+        "kind": "set",
+        "oldValue": false,
+        "newValue": true,
+        "actionIndex": 1
+      }
+    },
+    {
+      "type": "jump",
+      "sceneId": "scn_door",
+      "sceneVisit": 1,
+      "timeMs": 5000,
+      "objectId": "bra_open",
+      "payload": {
+        "to": "scn_open",
+        "reason": "branch"
+      }
+    },
+    {
+      "type": "scene_enter",
+      "sceneId": "scn_open",
+      "sceneVisit": 2,
+      "timeMs": 0,
+      "objectId": null,
+      "payload": {
+        "sceneName": "打开门"
+      }
+    },
+    {
+      "type": "ending_reached",
+      "sceneId": "scn_open",
+      "sceneVisit": 2,
+      "timeMs": 4000,
+      "objectId": null,
+      "payload": {
+        "endingName": "收到来信"
+      }
+    }
+  ]
+}

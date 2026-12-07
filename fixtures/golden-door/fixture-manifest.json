@@ -1,0 +1,68 @@
+{
+  "fixtureVersion": "1.0.0",
+  "generatedBy": "scripts/make-golden-media.mjs",
+  "source": "原创合成测试媒体（lavfi 颜色源 + 每秒跳变白带/逐帧移动方块 + 440Hz 弱正弦环境音），与项目同仓库许可。无文字秒标：宿主 ffmpeg 8.1 公式未启用 freetype，以颜色与几何秒标代替。",
+  "ffmpeg": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "assets": [
+    {
+      "id": "ast_door",
+      "file": "assets/ast_door.mp4",
+      "kind": "video",
+      "sizeBytes": 23911,
+      "durationMs": 6000,
+      "frameCount": 180,
+      "codec": "h264",
+      "profile": "High",
+      "pixFmt": "yuv420p",
+      "width": 1920,
+      "height": 1080,
+      "frameRate": "30/1",
+      "audioCodec": "aac",
+      "sha256": "fc4ef1b45fa08ac24c8cecd29c04add52524808a7547d04b2b4082aa29010e1f"
+    },
+    {
+      "id": "ast_open",
+      "file": "assets/ast_open.mp4",
+      "kind": "video",
+      "sizeBytes": 17017,
+      "durationMs": 4000,
+      "frameCount": 120,
+      "codec": "h264",
+      "profile": "High",
+      "pixFmt": "yuv420p",
+      "width": 1920,
+      "height": 1080,
+      "frameRate": "30/1",
+      "audioCodec": "aac",
+      "sha256": "7c57af7d0035e6003463e4a2269c41c40c68426fbd735d9f333efefed534815c"
+    },
+    {
+      "id": "ast_leave",
+      "file": "assets/ast_leave.mp4",
+      "kind": "video",
+      "sizeBytes": 16830,
+      "durationMs": 4000,
+      "frameCount": 120,
+      "codec": "h264",
+      "profile": "High",
+      "pixFmt": "yuv420p",
+      "width": 1920,
+      "height": 1080,
+      "frameRate": "30/1",
+      "audioCodec": "aac",
+      "sha256": "fe1c9b1e2a1b85e763746f480861a40785d9c830ea5734ce8e63685a1df9d9b0"
+    },
+    {
+      "id": "ast_ambience",
+      "file": "assets/ast_ambience.wav",
+      "kind": "audio",
+      "sizeBytes": 1152078,
+      "durationMs": 6000,
+      "codec": "pcm_s16le",
+      "bitsPerSample": 16,
+      "sampleRate": 48000,
+      "channels": 2,
+      "sha256": "7b4b6b74d7b14cf779fbf0896c9588efbf93e52ee9c87bd110e21684d053f5b2"
+    }
+  ]
+}
